@@ -1,0 +1,14 @@
+{
+  "name": "psd-bundle",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "cp node_modules/ag-psd/dist/bundle.js ../ag-psd.bundle.js"
+  },
+  "dependencies": {
+    "ag-psd": "^28.5.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.21.0"
+  }
+}
